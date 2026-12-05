@@ -1,97 +1,97 @@
 {
   "defconLevel": 1,
   "siLevel": 5,
-  "lastUpdated": "2026-11-29 12:00 UTC",
+  "lastUpdated": "2026-12-06 12:00 UTC",
   "signals": [
     {
       "category": "military",
-      "title": "A new nuclear space race: U.S., China and Russia compete to power future moon bases - WBFF",
+      "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 - The Kyiv Independent",
       "region": "Europe / NATO",
       "severity": "high",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUzRyZ0ZvZFRiYlBqanJsX3llMVlmM0NfLXcxcEpYZDNmMEV6eXlqQzJNQjA1a0tqWmlKUmlpYnpfeEtJNXdocjJlZWJHcTlERHlGajlpRzBXeXdRaWRpVXRfSnFfV0M5NFJtMTBmTEJ3SXNiRWlaZ1VjaWUzTnBOcXRFVDZ2bUI4ckhralpiRFd1T…",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUzRyZ0ZvZFRiYlBqanJsX3llMVlmM0NfLXcxcEpYZDNmMEV6eXlqQzJNQjA1a0tqWmlKUmlpYnpfeEtJNXdocjJlZWJHcTlERHlGajlpRzBXeXdRaWRpVXRfSnFfV0M5NFJtMTBmTEJ3SXNiRWlaZ1VjaWUzTnBOcXRFVDZ2bUI4ckhralpiRFd1TmhpV3g3MDFUMWJHU2hudVhVakx2MHRIQkRXeXNDRXF2WUxFTUthWFlzX0F5QVQxZ0UxVGpMRDRqYzJhNkpzcnk4X1ZCc09QX3pEN3hHbi1n?oc=5"
-    },
-    {
-      "category": "si",
-      "title": "DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns - KuCoin",
-      "region": "Global / Frontier Labs",
-      "severity": "low",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1Zc…",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5…",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5"
     },
     {
       "category": "military",
-      "title": "Could Syrian troops help in the fight against the Houthis? - Al Majalla",
-      "region": "Middle East",
-      "severity": "low",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNczE5QUdvUXpCU3UyQnMwaGxSVEpEbEhRNWdtOTNHNjg0cWNvczk2a1hwbFVVUUN6dlRpbkc3YV9XU0pEVm1MTlh0VkQ4dXZxMEdIa3pUNEUyZzhkOHZ3N0tRTkZOaVkxeG4xT29Ma0QyQ21JX0JSLU5TNHhtcHJLUngtWmxtYzNzRHYzNDZjbndEV…",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNczE5QUdvUXpCU3UyQnMwaGxSVEpEbEhRNWdtOTNHNjg0cWNvczk2a1hwbFVVUUN6dlRpbkc3YV9XU0pEVm1MTlh0VkQ4dXZxMEdIa3pUNEUyZzhkOHZ3N0tRTkZOaVkxeG4xT29Ma0QyQ21JX0JSLU5TNHhtcHJLUngtWmxtYzNzRHYzNDZjbndEVEU?oc=5"
-    },
-    {
-      "category": "military",
-      "title": "Middle East latest: Saudi Arabia intercepts Houthi cruise missile launched at Riyadh - The National",
-      "region": "Middle East",
+      "title": "Russia Strikes Ukrainian Power Facilities and Military Cargo Ship - اسلام تايمز",
+      "region": "Europe / NATO",
       "severity": "high",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3ZyS1JmQzZjVFBiWkpZNnJoTkNBSlFkajR3THFUT0RieVFPTnVaOF9PdEU2aXU4LUFJUkExbks5dnp2WGFFRHFPVFpONEFZejVjWk1GUWdxSjBrZnlxb0JLUWZuR2x4MVdmb1R4TnhSSlpCS1N4c0p3TmZXbTdLU0V3MzFPVFV0cmxuUEtYVkNpQ…",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3ZyS1JmQzZjVFBiWkpZNnJoTkNBSlFkajR3THFUT0RieVFPTnVaOF9PdEU2aXU4LUFJUkExbks5dnp2WGFFRHFPVFpONEFZejVjWk1GUWdxSjBrZnlxb0JLUWZuR2x4MVdmb1R4TnhSSlpCS1N4c0p3TmZXbTdLU0V3MzFPVFV0cmxuUEtYVkNpQQ?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWl6dHhtcDhiYXFQVnFiZUM2RHZSdXNuNmQ5VFA3NnJNTnFMWUtaTFJaSnMyenkxbGpqTmZ4WWpsRzVoQk1sNUZTelh2cENvOEhHQUZzUnB2eUNfa0JBUTN5MHI5b3RJWG9fMG44dG9jdmNFeTRRVGMzLW1PUjRZUzB1SzlTSEQ2bUFEVzE4elRDW…",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWl6dHhtcDhiYXFQVnFiZUM2RHZSdXNuNmQ5VFA3NnJNTnFMWUtaTFJaSnMyenkxbGpqTmZ4WWpsRzVoQk1sNUZTelh2cENvOEhHQUZzUnB2eUNfa0JBUTN5MHI5b3RJWG9fMG44dG9jdmNFeTRRVGMzLW1PUjRZUzB1SzlTSEQ2bUFEVzE4elRDWm9jNkxFUFphbHV2X3dheUQ2aUdnaWRTM3Zu?oc=5"
     },
     {
       "category": "military",
-      "title": "Mansfield Timberview defense stands firm against Brenham in regional semifinal win - Dallas News",
+      "title": "GIRLS BASKETBALL: Seminary’s defense shines in season-opening win - The Citizens' Voice",
       "region": "Global",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmR0VlNrb0FJTjVYSlJ6TXptTFFTTC1TZTZZaDRfLWJUcXB3WUhBSExrVkg1cWhRNnh2OFNHNGdSRDB1bmpXSnF1bWpBSC1JVnBpVDZEbGQ0VkFrZWl1Ti14dWQwOEQ0U0wwajM0WWg0aDlFeE9iQXh3Mk9JM2ktUmFJTWpGY0NjQm1id0U2TDlVO…",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmR0VlNrb0FJTjVYSlJ6TXptTFFTTC1TZTZZaDRfLWJUcXB3WUhBSExrVkg1cWhRNnh2OFNHNGdSRDB1bmpXSnF1bWpBSC1JVnBpVDZEbGQ0VkFrZWl1Ti14dWQwOEQ0U0wwajM0WWg0aDlFeE9iQXh3Mk9JM2ktUmFJTWpGY0NjQm1id0U2TDlVOG0xbU0wdDIwTENUU0JzckhfWm4xSnROcEdXZjBFYno2RUxmV1M1V21ObW5ldnI?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXVvUEtkT3NYWGtMRDBrZldZT3RkQVkzWXdRZEs2X01jLVRaeDFXSUFfbUhoWG94bWtDNFBuRDNGVFl4Rzc4WTRzVVJ5Z2JTdGU4aC1SR2c3S2lkLVQwa1Z4RTZSVmhRSWk4VEE3SC1JWmx6RTFYVThUNU9tdGRlWjk0UGNPUFdPQVFMcHA5c0lfd…",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXVvUEtkT3NYWGtMRDBrZldZT3RkQVkzWXdRZEs2X01jLVRaeDFXSUFfbUhoWG94bWtDNFBuRDNGVFl4Rzc4WTRzVVJ5Z2JTdGU4aC1SR2c3S2lkLVQwa1Z4RTZSVmhRSWk4VEE3SC1JWmx6RTFYVThUNU9tdGRlWjk0UGNPUFdPQVFMcHA5c0lfd3AyTVRRMXZiYXV0UEpjeVhuczNPYXM?oc=5"
     },
     {
       "category": "military",
-      "title": "Kabayel aims to start his ‘era’ in first WBC heavyweight title defense against Hysa - El Dorado News-Times",
+      "title": "Latest News | Arkansas governor nominates Fort Smith base for major military installation - 5newsonline.com",
       "region": "Global",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlNPdzhKTnlBM3hCX3Z3eFk1bVdyX3htVUpmOE4wdEgwSmxGUlVhVXZaeTNIM1dQNDRTZjVQd2FLa3Y0VnhCbHNMa2xTbEpaVl95cWV2MjlfNmhLeF9Cc0Q4V1lLdEpSa3dQdEt4ODVJQ2poS1gxdkVOSi13UnZWMnNVVEVXZm1yQ21PQWU5dTdET…",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlNPdzhKTnlBM3hCX3Z3eFk1bVdyX3htVUpmOE4wdEgwSmxGUlVhVXZaeTNIM1dQNDRTZjVQd2FLa3Y0VnhCbHNMa2xTbEpaVl95cWV2MjlfNmhLeF9Cc0Q4V1lLdEpSa3dQdEt4ODVJQ2poS1gxdkVOSi13UnZWMnNVVEVXZm1yQ21PQWU5dTdET3c?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxQLUkwU05wdms5eWNsQ1ZCbVZBR0VNdG53WkFaZ2o4eWtfbzJpQ0lzWUp0VnF2dUZkUHl6cTUxQ1lYYjBkOVVyUE1wMnFDTzFBLUc1MlhpTTBOYUVyeHZZVmZfdml5MFFfWDdCdi1WZDM5VHNfNkt3cDBITS1uel9CcEpwY2VCS0FIWnpVbWkwOTJuR…",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQLUkwU05wdms5eWNsQ1ZCbVZBR0VNdG53WkFaZ2o4eWtfbzJpQ0lzWUp0VnF2dUZkUHl6cTUxQ1lYYjBkOVVyUE1wMnFDTzFBLUc1MlhpTTBOYUVyeHZZVmZfdml5MFFfWDdCdi1WZDM5VHNfNkt3cDBITS1uel9CcEpwY2VCS0FIWnpVbWkwOTJuRHhQcDJLUVMtUzMtUEdiN0ozTFBXc3o5T0E1Rk5qYndySjhwc0lMeDl5UnI1cnR1NF80eDJKdjdfYXBKcWd3cGhrQUVNSV9MSC1WRDhfSlZiREFNOWpYQ1BlVzQyUHFNc3A5Y1hpQkhaVW9RVzJDV2tRRkt5cGV6dHhpNmdyNQ?oc=5"
+    },
+    {
+      "category": "military",
+      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "region": "Middle East",
+      "severity": "low",
+      "confidence": "Corroborated",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQS…",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
     },
     {
       "category": "si",
-      "title": "As test cheating using artificial intelligence (AI) spreads, candidates for the national examination.. - 매일경제",
+      "title": "Cédric Villani, Fields Medal laureate: In the face of AI, 'we must restore the great mathematical edifice' - Le Monde.fr",
       "region": "Global / Frontier Labs",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE04T3pRMF9FVGpKTDhjaENuYTcwbUVqV1BrdGdqRjFsSFNNUmpKYXlsaVlNbVhFZnYtX2Rya25SUm5Ic19SWGRlN3YyWnBlbDFhS2c?oc=5\" target=\"_blank\">As test cheating using artificial intelligence (AI) spreads, ca…",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04T3pRMF9FVGpKTDhjaENuYTcwbUVqV1BrdGdqRjFsSFNNUmpKYXlsaVlNbVhFZnYtX2Rya25SUm5Ic19SWGRlN3YyWnBlbDFhS2c?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSzlXcXhNQ051Xy1uZGZIMjhXclFIbXBldmlUUUl6U2FvWHZCX2Zad29OTEJrMHM2TVFQMzhBRFRZSjIwMGROUzRnZ3ZMLWc0QmJOY2RMdEJZMGJ6RV9mZUtqUU5zSGZTdi16Yzc4MUFnZ0VoZzZwU2c1WkMwbkQ2dnFiYkdIX3dpclBmUU8ySEtzY…",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSzlXcXhNQ051Xy1uZGZIMjhXclFIbXBldmlUUUl6U2FvWHZCX2Zad29OTEJrMHM2TVFQMzhBRFRZSjIwMGROUzRnZ3ZMLWc0QmJOY2RMdEJZMGJ6RV9mZUtqUU5zSGZTdi16Yzc4MUFnZ0VoZzZwU2c1WkMwbkQ2dnFiYkdIX3dpclBmUU8ySEtzY0pQeFpaUEtXa1hMdWl2VjhhOFI0Z0RKQlA1d3pkWVlDaldQelVIRGlha0JaV19wMkNBYVJwTDRYeVVKLXVhOVlHeDY3TFlubVQtdGJHTzI1aUpRRTZVeWN1dWtzRUphOFlwdEFreVRmQndPTzA?oc=5"
     },
     {
       "category": "si",
-      "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity - The Guardian",
-      "region": "Global / Frontier Labs",
-      "severity": "high",
-      "confidence": "Corroborated",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHAxM3BibFJQcXdRTThreUROWVplVFpnQnVjRktrbHJROHZxLWs0a1JnejVVeW93RjVOb0dZX25JcXhVUWttUFNwQnVkenRQM3p6ZHN1ankwazRIWFI2SWdKZlNkQkRxSHJ5cEFsbXZMV28yZTZ5SmZVeWdWbHBpck5uM1BCbEVhQ0tUVWtVRnhTY…",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHAxM3BibFJQcXdRTThreUROWVplVFpnQnVjRktrbHJROHZxLWs0a1JnejVVeW93RjVOb0dZX25JcXhVUWttUFNwQnVkenRQM3p6ZHN1ankwazRIWFI2SWdKZlNkQkRxSHJ5cEFsbXZMV28yZTZ5SmZVeWdWbHBpck5uM1BCbEVhQ0tUVWtVRnhTYm52ZmdJdXExOUF5dWtGUVg2NkUwaUZjTUFpd29XbF9IWVMxSlJZVFlLUmR6djJyN3hEMjI3NVZXYw?oc=5"
-    },
-    {
-      "category": "si",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn - The Guardian",
+      "title": "On India’s AI law agenda: Should foreign firms face additional obligations? - The Indian Express",
       "region": "Global / Frontier Labs",
       "severity": "low",
-      "confidence": "Corroborated",
+      "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZ…",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEhhem1NTGZWa0h6Yy1CaEU2US1sMUZpTnk4UGR6UUFUeGZfZzlNZVl0M3dmS0ZDT2ZnNzhRTEJmeGlMQllram5CZ3QwcUNIVDRkZmMtUk1Da1p5cDRIMmNBdVAxSWJ5bjc2WWVWRDVhV2F1bUZpU2tYdGxkV2tLR09fVEFvcjdWRkJLYnNQZk5ua…",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEhhem1NTGZWa0h6Yy1CaEU2US1sMUZpTnk4UGR6UUFUeGZfZzlNZVl0M3dmS0ZDT2ZnNzhRTEJmeGlMQllram5CZ3QwcUNIVDRkZmMtUk1Da1p5cDRIMmNBdVAxSWJ5bjc2WWVWRDVhV2F1bUZpU2tYdGxkV2tLR09fVEFvcjdWRkJLYnNQZk5uaks2Y3hIVjE4R3JuUjJtNTZmTFVFa3AwZ2UxN1hTTXJFQ0V3X25tVEFOeUZHRDVHaEVibV9QRFhR0gHQAUFVX3lxTE5ycjhJWDB0Tl9zS3dfOUhCMHNSMjdDclI0ZzBrek5qUmJxTTk1XzRiX2FMa18zLUR5X2NCU1JpTEdNY2thZjZZV0R4d282OV9NLWR6dnlTdTZQYWRLSE1PM2NfSjJuUDVpX0VGSF9ickxfZDZGWTEtUGlfVlZUdWw5ZkNma2wtSHFsRE1XQlpMdU9DbTRzSEFSeU15LWF6LXhkTF9hYlNFeENtcWdsXzllY0x1Qzh1Q0hvU0Q4UzItYU55d1hQekVtN3JzNlA4TWQ?oc=5"
+    },
+    {
+      "category": "si",
+      "title": "AI Safety Paper Emphasizes System Controls Over Hidden Model Goals - www.tokenpost.com",
+      "region": "Global / Frontier Labs",
+      "severity": "low",
+      "confidence": "Single-source",
+      "time": "2h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqYTVjZm92dVpfX0NyLVdld2dPWTd2UDdPLUNDc0k5TUtBcm9tX2l0TFpsRVd6QThjMlpMTk1vZ2phcmRxM3k5V3lXajJqblhUQnE2eE1kUWhleW8?oc=5\" target=\"_blank\">AI Safety Paper Emphasizes System Controls Over Hid…",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqYTVjZm92dVpfX0NyLVdld2dPWTd2UDdPLUNDc0k5TUtBcm9tX2l0TFpsRVd6QThjMlpMTk1vZ2phcmRxM3k5V3lXajJqblhUQnE2eE1kUWhleW8?oc=5"
+    },
+    {
+      "category": "si",
+      "title": "Bill Endorses OpenAI, Anthropic AI Rules - Wisevoter",
+      "region": "Global / Frontier Labs",
+      "severity": "low",
+      "confidence": "Single-source",
+      "time": "2h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnpYUTA3anN5UlpnUmVmUUd1QUNBdy11Wm1CUW13YmNWT3VoUnNRUC1EUGdTZ3FSeUFiaHctMU5rRGM0cFN4R0l0OFBtZkRWY05TZW9sLUpIdklOcnVOMFYxNGNSM3puRERVVzRuQjA1ZlZqRzA2SnNyaGN1YnpRa1N0NEY3ejFEc3Mw?oc=5\" ta…",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnpYUTA3anN5UlpnUmVmUUd1QUNBdy11Wm1CUW13YmNWT3VoUnNRUC1EUGdTZ3FSeUFiaHctMU5rRGM0cFN4R0l0OFBtZkRWY05TZW9sLUpIdklOcnVOMFYxNGNSM3puRERVVzRuQjA1ZlZqRzA2SnNyaGN1YnpRa1N0NEY3ejFEc3Mw?oc=5"
     }
   ],
   "newsTracker": [
@@ -233,7 +233,6 @@
   ],
   "history": {
     "labels": [
-      "Aug 15",
       "Aug 22",
       "Aug 29",
       "Sep 5",
@@ -248,7 +247,8 @@
       "Nov 7",
       "Nov 14",
       "Nov 21",
-      "Nov 28"
+      "Nov 28",
+      "Dec 5"
     ],
     "defcon": [
       1,
