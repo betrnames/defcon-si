@@ -1,97 +1,97 @@
 {
   "defconLevel": 1,
   "siLevel": 5,
-  "lastUpdated": "2026-12-06 12:00 UTC",
+  "lastUpdated": "2026-12-13 12:00 UTC",
   "signals": [
     {
       "category": "military",
-      "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17 - The Kyiv Independent",
-      "region": "Europe / NATO",
+      "title": "The United States is considering the possibility of a military invasion of Cuba by the end of the year – media report…",
+      "region": "Global",
+      "severity": "high",
+      "confidence": "Corroborated",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMjAyYkZ6NGdKaDZzZ19zbV9YNU9YdjNOZG13NC1obk9aSmUxTUVxRjc2cmlpZlFKRzlIanJvZ083d01pQmVEQm04SVBLZGVmR0lWdTlnSDRmZ2pJNm9JUmlNWUgweEJIZFFob19VNklXTThkVmxiNHpZV0htdi1IMXhsNlM1Z2ppTFZPaFhFVzJYe…",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMjAyYkZ6NGdKaDZzZ19zbV9YNU9YdjNOZG13NC1obk9aSmUxTUVxRjc2cmlpZlFKRzlIanJvZ083d01pQmVEQm04SVBLZGVmR0lWdTlnSDRmZ2pJNm9JUmlNWUgweEJIZFFob19VNklXTThkVmxiNHpZV0htdi1IMXhsNlM1Z2ppTFZPaFhFVzJYenFORURXVEdJOTJoUndOX2xUbl94Mi1wZlBHaEJsQWd4dDE5MTZBVHNyWDExSjRHWHpfQlA5MDVRdGtDbmoyQXRlMklR0gHUAUFVX3lxTE1tdUpIWHBTSzl3X1hqS2tVTVJ3cFN5QU9MR1ZtVG1PRy1kUlFPRDNQVDhNR1o0RUlraXpXNVdPQTFIVFdnMVJkM0NQZ2RNYjNINGhtaFJOOGxvbU9oekoxekdSMUp6OG9VdzJXVUJfVWc0X0ZlUjNFcW13Sk1tWmNOU2thRlZyczJZcnZjU1pfbktVVjhyNVhEMDgyZGo5WEQzcEthcVhtdlB1Y24ydGZXQ2JWY19jV3VjOEZwVFh1T250bGFYcnN3X0gzYXp0M2dKbWd0?oc=5"
+    },
+    {
+      "category": "military",
+      "title": "Opinion: AR-15s are ideal for mass shootings. The Pentagon knew this decades ago. - The Salt Lake Tribune",
+      "region": "Global",
       "severity": "high",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5…",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlF5eTA2Q0hReVY4dVFDWmZROW9WbG9OVjVxRTEwRTRETjdfTGN3Z2FfTnVna21EZXhqcWpRVzI4ekhTNFFaTFdlY1pQZnpWMzU1NDVVeEdlWGFNZ0ctNmdlT09oNEliWTRjX2lOZE5yS2hDUmN1ZWVKaGpkV3hsZkJEdXY5S2ZXakE?oc=5\" tar…",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlF5eTA2Q0hReVY4dVFDWmZROW9WbG9OVjVxRTEwRTRETjdfTGN3Z2FfTnVna21EZXhqcWpRVzI4ekhTNFFaTFdlY1pQZnpWMzU1NDVVeEdlWGFNZ0ctNmdlT09oNEliWTRjX2lOZE5yS2hDUmN1ZWVKaGpkV3hsZkJEdXY5S2ZXakE?oc=5"
     },
     {
       "category": "military",
-      "title": "Russia Strikes Ukrainian Power Facilities and Military Cargo Ship - اسلام تايمز",
-      "region": "Europe / NATO",
-      "severity": "high",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWl6dHhtcDhiYXFQVnFiZUM2RHZSdXNuNmQ5VFA3NnJNTnFMWUtaTFJaSnMyenkxbGpqTmZ4WWpsRzVoQk1sNUZTelh2cENvOEhHQUZzUnB2eUNfa0JBUTN5MHI5b3RJWG9fMG44dG9jdmNFeTRRVGMzLW1PUjRZUzB1SzlTSEQ2bUFEVzE4elRDW…",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWl6dHhtcDhiYXFQVnFiZUM2RHZSdXNuNmQ5VFA3NnJNTnFMWUtaTFJaSnMyenkxbGpqTmZ4WWpsRzVoQk1sNUZTelh2cENvOEhHQUZzUnB2eUNfa0JBUTN5MHI5b3RJWG9fMG44dG9jdmNFeTRRVGMzLW1PUjRZUzB1SzlTSEQ2bUFEVzE4elRDWm9jNkxFUFphbHV2X3dheUQ2aUdnaWRTM3Zu?oc=5"
-    },
-    {
-      "category": "military",
-      "title": "GIRLS BASKETBALL: Seminary’s defense shines in season-opening win - The Citizens' Voice",
+      "title": "San Diego’s defense industry continues to boost local economy, report shows - San Diego Union-Tribune",
       "region": "Global",
-      "severity": "low",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXVvUEtkT3NYWGtMRDBrZldZT3RkQVkzWXdRZEs2X01jLVRaeDFXSUFfbUhoWG94bWtDNFBuRDNGVFl4Rzc4WTRzVVJ5Z2JTdGU4aC1SR2c3S2lkLVQwa1Z4RTZSVmhRSWk4VEE3SC1JWmx6RTFYVThUNU9tdGRlWjk0UGNPUFdPQVFMcHA5c0lfd…",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXVvUEtkT3NYWGtMRDBrZldZT3RkQVkzWXdRZEs2X01jLVRaeDFXSUFfbUhoWG94bWtDNFBuRDNGVFl4Rzc4WTRzVVJ5Z2JTdGU4aC1SR2c3S2lkLVQwa1Z4RTZSVmhRSWk4VEE3SC1JWmx6RTFYVThUNU9tdGRlWjk0UGNPUFdPQVFMcHA5c0lfd3AyTVRRMXZiYXV0UEpjeVhuczNPYXM?oc=5"
-    },
-    {
-      "category": "military",
-      "title": "Latest News | Arkansas governor nominates Fort Smith base for major military installation - 5newsonline.com",
-      "region": "Global",
-      "severity": "low",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxQLUkwU05wdms5eWNsQ1ZCbVZBR0VNdG53WkFaZ2o4eWtfbzJpQ0lzWUp0VnF2dUZkUHl6cTUxQ1lYYjBkOVVyUE1wMnFDTzFBLUc1MlhpTTBOYUVyeHZZVmZfdml5MFFfWDdCdi1WZDM5VHNfNkt3cDBITS1uel9CcEpwY2VCS0FIWnpVbWkwOTJuR…",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQLUkwU05wdms5eWNsQ1ZCbVZBR0VNdG53WkFaZ2o4eWtfbzJpQ0lzWUp0VnF2dUZkUHl6cTUxQ1lYYjBkOVVyUE1wMnFDTzFBLUc1MlhpTTBOYUVyeHZZVmZfdml5MFFfWDdCdi1WZDM5VHNfNkt3cDBITS1uel9CcEpwY2VCS0FIWnpVbWkwOTJuRHhQcDJLUVMtUzMtUEdiN0ozTFBXc3o5T0E1Rk5qYndySjhwc0lMeDl5UnI1cnR1NF80eDJKdjdfYXBKcWd3cGhrQUVNSV9MSC1WRDhfSlZiREFNOWpYQ1BlVzQyUHFNc3A5Y1hpQkhaVW9RVzJDV2tRRkt5cGV6dHhpNmdyNQ?oc=5"
-    },
-    {
-      "category": "military",
-      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-      "region": "Middle East",
       "severity": "low",
       "confidence": "Corroborated",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQS…",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkhsOWxxRzI2dGlYTGtYY2hSUTdMc012RHI2WEN0c1VjcHRiRkNVLUV6eEhkOHo3cWc1VjJQclI5Um1TRzZoWDkwZmJkS0hQWUNQZHJ1Rk1PZk5aa1RIQ0hZTkdxeXJMd2hpNmtjTkR3VDl5UExrNjJBVlZjMktuYkMydWdUeEk4NlJlVDNUV0ZCa…",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkhsOWxxRzI2dGlYTGtYY2hSUTdMc012RHI2WEN0c1VjcHRiRkNVLUV6eEhkOHo3cWc1VjJQclI5Um1TRzZoWDkwZmJkS0hQWUNQZHJ1Rk1PZk5aa1RIQ0hZTkdxeXJMd2hpNmtjTkR3VDl5UExrNjJBVlZjMktuYkMydWdUeEk4NlJlVDNUV0ZCak02Q2VIOEI5Zk1EUTJ2Y2t3a0dtM1I0TERlYmt0d0duQi1NZXRUT3VKZG1VQQ?oc=5"
+    },
+    {
+      "category": "military",
+      "title": "George Answers Your Questions: Poland, Projectiles and Tensions in NATO - Geopolitical Futures",
+      "region": "Europe / NATO",
+      "severity": "low",
+      "confidence": "Single-source",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW9rR21PLWJXUnFwTUFuLS01cUhJVFBYclJMTUlVdGJiUXpPZlRUZ0g4T3ZlbUctZWdsSVQxTTd4Vk1kRGFPXzZyX3RoQ28xNWhZOU82Snpia1NEcUxDM3hwRmVBVEkyWi1fWDg3NHRtVExBdHlNekd4SlVTVDZOVkwzT1g1X0tRei1mRjR5ZF84S…",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW9rR21PLWJXUnFwTUFuLS01cUhJVFBYclJMTUlVdGJiUXpPZlRUZ0g4T3ZlbUctZWdsSVQxTTd4Vk1kRGFPXzZyX3RoQ28xNWhZOU82Snpia1NEcUxDM3hwRmVBVEkyWi1fWDg3NHRtVExBdHlNekd4SlVTVDZOVkwzT1g1X0tRei1mRjR5ZF84SkVGSUwyNjB2NF9KSDRtZV9tMQ?oc=5"
+    },
+    {
+      "category": "military",
+      "title": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders - Herald-Banner",
+      "region": "Global",
+      "severity": "low",
+      "confidence": "Single-source",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZHNMbjhtZnl1TG1pV3VwTWdkZzNPN0JlOHlEcDdvMEMweFhWenpzMnpEVjI0cXdKb2JiQVl5cWJKb3V1bGwwc0V4Z2JmSi1mSjgwYnVMYVlUUFB5Tk91VUpLUzBoQVluY2VpT25PU204Y1FYMzVnRjY2cllPd2ZCT1poUXBuZzZjYXZrTVo3UVJrY…",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZHNMbjhtZnl1TG1pV3VwTWdkZzNPN0JlOHlEcDdvMEMweFhWenpzMnpEVjI0cXdKb2JiQVl5cWJKb3V1bGwwc0V4Z2JmSi1mSjgwYnVMYVlUUFB5Tk91VUpLUzBoQVluY2VpT25PU204Y1FYMzVnRjY2cllPd2ZCT1poUXBuZzZjYXZrTVo3UVJrYTd1SndwYTczaXZuOXZiNTNQZ2NXNklaTmU1aGY2SWptTzJIZWtBNUFqUkJOd3p4aVRaSmdTMGxJRndQamM1VVgzSFlJbFg4elYtMjBLRlkzWExwRHRKcDJlai1pcGhDdjktWWIxRm1CT04zTEk?oc=5"
     },
     {
       "category": "si",
-      "title": "Cédric Villani, Fields Medal laureate: In the face of AI, 'we must restore the great mathematical edifice' - Le Monde.fr",
+      "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune",
       "region": "Global / Frontier Labs",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSzlXcXhNQ051Xy1uZGZIMjhXclFIbXBldmlUUUl6U2FvWHZCX2Zad29OTEJrMHM2TVFQMzhBRFRZSjIwMGROUzRnZ3ZMLWc0QmJOY2RMdEJZMGJ6RV9mZUtqUU5zSGZTdi16Yzc4MUFnZ0VoZzZwU2c1WkMwbkQ2dnFiYkdIX3dpclBmUU8ySEtzY…",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSzlXcXhNQ051Xy1uZGZIMjhXclFIbXBldmlUUUl6U2FvWHZCX2Zad29OTEJrMHM2TVFQMzhBRFRZSjIwMGROUzRnZ3ZMLWc0QmJOY2RMdEJZMGJ6RV9mZUtqUU5zSGZTdi16Yzc4MUFnZ0VoZzZwU2c1WkMwbkQ2dnFiYkdIX3dpclBmUU8ySEtzY0pQeFpaUEtXa1hMdWl2VjhhOFI0Z0RKQlA1d3pkWVlDaldQelVIRGlha0JaV19wMkNBYVJwTDRYeVVKLXVhOVlHeDY3TFlubVQtdGJHTzI1aUpRRTZVeWN1dWtzRUphOFlwdEFreVRmQndPTzA?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzd…",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5"
     },
     {
       "category": "si",
-      "title": "On India’s AI law agenda: Should foreign firms face additional obligations? - The Indian Express",
+      "title": "OpenAI to finalise investment roadmap for AI, data centres in Telangana - Business Standard",
+      "region": "Global / Frontier Labs",
+      "severity": "moderate",
+      "confidence": "Single-source",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRhUzR4alRhYUhIdVhtdFVXREt4VVhyaVZ1TUNKSkRmQzF0RXNSOUw4SzdTMV91cmNrM3BzQjJNbkxqQ1FPaDZIN0Fxc1FrTU9oUnFfTGgwTVJwRS1MbDdHWkVyYlMwd3Rpam1KTC1YZGRsdkZJTHBnSW9NMWloZlN3aWVIVWZ1NjZ4UERNZmRKV…",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRhUzR4alRhYUhIdVhtdFVXREt4VVhyaVZ1TUNKSkRmQzF0RXNSOUw4SzdTMV91cmNrM3BzQjJNbkxqQ1FPaDZIN0Fxc1FrTU9oUnFfTGgwTVJwRS1MbDdHWkVyYlMwd3Rpam1KTC1YZGRsdkZJTHBnSW9NMWloZlN3aWVIVWZ1NjZ4UERNZmRKV3ozZFVwcTd2M2pFdlo5YU5ETk5HLVRrRlN3NElVS0JQSEpJbWMtUlFmSG1WWk1KTUNXampoemx4Q1JXNXBfQVBBeGtxOEVWNDRXRV9ya1BxaXlvM3lRZFI2VzhONHPSAfYBQVVfeXFMUDZUQTQ4UlVzZ3Y0aHA5X191OVFSNmM3UDlVbDV1azNsSnIwa25paEVzZk8tZGFwTzRJd0xFUG14LURRRGZUYkdqUzJzcGI0R1AxY1BHQjNmRnl0OVBjWmhjc29SODlhblo0bzhLdmdYSDRNd2tkb0ZlRkpQT0lrcnJNSUR3Qm93b0JycTFxcHFMSGppOU5Mb2F5WjBRRkI5ZjNhM3VyUnRPbjNibm9IMmd0WG1oYmlqVEhHWG1FeUdJZHJBSnZKNk85T0EyLU9tZVlNeVVwMVdQVi1sRm5ZeWVtM2dzdk9mSUFGV1ZBZGhtZVVaQmh3?oc=5"
+    },
+    {
+      "category": "si",
+      "title": "Free AI Image Upscaler RePixel Runs A Powerful 4-Billion-Parameter AI Model On Just 8 GB Of VRAM, No Subscriptions Re…",
       "region": "Global / Frontier Labs",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEhhem1NTGZWa0h6Yy1CaEU2US1sMUZpTnk4UGR6UUFUeGZfZzlNZVl0M3dmS0ZDT2ZnNzhRTEJmeGlMQllram5CZ3QwcUNIVDRkZmMtUk1Da1p5cDRIMmNBdVAxSWJ5bjc2WWVWRDVhV2F1bUZpU2tYdGxkV2tLR09fVEFvcjdWRkJLYnNQZk5ua…",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEhhem1NTGZWa0h6Yy1CaEU2US1sMUZpTnk4UGR6UUFUeGZfZzlNZVl0M3dmS0ZDT2ZnNzhRTEJmeGlMQllram5CZ3QwcUNIVDRkZmMtUk1Da1p5cDRIMmNBdVAxSWJ5bjc2WWVWRDVhV2F1bUZpU2tYdGxkV2tLR09fVEFvcjdWRkJLYnNQZk5uaks2Y3hIVjE4R3JuUjJtNTZmTFVFa3AwZ2UxN1hTTXJFQ0V3X25tVEFOeUZHRDVHaEVibV9QRFhR0gHQAUFVX3lxTE5ycjhJWDB0Tl9zS3dfOUhCMHNSMjdDclI0ZzBrek5qUmJxTTk1XzRiX2FMa18zLUR5X2NCU1JpTEdNY2thZjZZV0R4d282OV9NLWR6dnlTdTZQYWRLSE1PM2NfSjJuUDVpX0VGSF9ickxfZDZGWTEtUGlfVlZUdWw5ZkNma2wtSHFsRE1XQlpMdU9DbTRzSEFSeU15LWF6LXhkTF9hYlNFeENtcWdsXzllY0x1Qzh1Q0hvU0Q4UzItYU55d1hQekVtN3JzNlA4TWQ?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaVJka2lFQjRITUdrRHBvS0ItNHoyS245M0I1RzBmNHBxYS1HdU12dzA4bG5VZFVSZkRqRWs3d3FLZ2RCbFNfcUJ3OW5hWmY5Rl9ZdXZlN3Fld0FTaDR0bVdGeURnNzR4TFFGUU12VzRWbllMYUNxR2RmRU11TTI4QVA5TF9DVnJiR0lZejczdGNkT…",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaVJka2lFQjRITUdrRHBvS0ItNHoyS245M0I1RzBmNHBxYS1HdU12dzA4bG5VZFVSZkRqRWs3d3FLZ2RCbFNfcUJ3OW5hWmY5Rl9ZdXZlN3Fld0FTaDR0bVdGeURnNzR4TFFGUU12VzRWbllMYUNxR2RmRU11TTI4QVA5TF9DVnJiR0lZejczdGNkTUtvOG1COG5GQURxZC05N0R1VHNTRWN4VHJBajByM0oydU5XMnFmVUNScHRtWHBRUkJFdm05OG9QcUxjWEh2SXZJNlhQeEZoRXAy0gHiAUFVX3lxTFAtRlZzek1oVzFhQnRTX1piLWU1eWV2emh0ZDdVR1c2ZWcxdDFFUXZSdU9zb1lFaVRSdHd2OWJYYmRUUXN3RFJZLUVESlhkeEdvb3ZoQ2hZTFg4LXVPMWJFck0xVlhmWXlxUko1WC11Qll5Z1dfbmo4UTZWWXY3ZE16ZU9qLUlGRkJqOWVkTHZhOHNrd240SjhKZ2xDOEFkVFRrbkkxTy1NYnZjY1NjcEUxcW51dEFPMFpJaWRjRjdKRXJIMlFvczVoOHpOdE1Hc0k1SEtvX2FqZ0pGRlBZOGxLeUE?oc=5"
     },
     {
       "category": "si",
-      "title": "AI Safety Paper Emphasizes System Controls Over Hidden Model Goals - www.tokenpost.com",
+      "title": "OpenAI updates its flagship AI model: What GPT-6.3 Astra can do - Root-Nation.com",
       "region": "Global / Frontier Labs",
       "severity": "low",
       "confidence": "Single-source",
-      "time": "2h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqYTVjZm92dVpfX0NyLVdld2dPWTd2UDdPLUNDc0k5TUtBcm9tX2l0TFpsRVd6QThjMlpMTk1vZ2phcmRxM3k5V3lXajJqblhUQnE2eE1kUWhleW8?oc=5\" target=\"_blank\">AI Safety Paper Emphasizes System Controls Over Hid…",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqYTVjZm92dVpfX0NyLVdld2dPWTd2UDdPLUNDc0k5TUtBcm9tX2l0TFpsRVd6QThjMlpMTk1vZ2phcmRxM3k5V3lXajJqblhUQnE2eE1kUWhleW8?oc=5"
-    },
-    {
-      "category": "si",
-      "title": "Bill Endorses OpenAI, Anthropic AI Rules - Wisevoter",
-      "region": "Global / Frontier Labs",
-      "severity": "low",
-      "confidence": "Single-source",
-      "time": "2h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnpYUTA3anN5UlpnUmVmUUd1QUNBdy11Wm1CUW13YmNWT3VoUnNRUC1EUGdTZ3FSeUFiaHctMU5rRGM0cFN4R0l0OFBtZkRWY05TZW9sLUpIdklOcnVOMFYxNGNSM3puRERVVzRuQjA1ZlZqRzA2SnNyaGN1YnpRa1N0NEY3ejFEc3Mw?oc=5\" ta…",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnpYUTA3anN5UlpnUmVmUUd1QUNBdy11Wm1CUW13YmNWT3VoUnNRUC1EUGdTZ3FSeUFiaHctMU5rRGM0cFN4R0l0OFBtZkRWY05TZW9sLUpIdklOcnVOMFYxNGNSM3puRERVVzRuQjA1ZlZqRzA2SnNyaGN1YnpRa1N0NEY3ejFEc3Mw?oc=5"
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXA5WVpxbzVGU01XU2l4cGRKVnl3c0FrOFE3VWJTb0daeGQtVGxyelVOdE54TEdfSVFnNlo3Vm1YcGNYUF9VdDdvdXpJSktYc3ZQSUpwTzVydjhBOGtBWlplbFBPTHlWdU4tNk5JMkRSYmxwM0p0OU12U2hSOTExTVFyZjRmWFRwTl96V1VfN0Frd…",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXA5WVpxbzVGU01XU2l4cGRKVnl3c0FrOFE3VWJTb0daeGQtVGxyelVOdE54TEdfSVFnNlo3Vm1YcGNYUF9VdDdvdXpJSktYc3ZQSUpwTzVydjhBOGtBWlplbFBPTHlWdU4tNk5JMkRSYmxwM0p0OU12U2hSOTExTVFyZjRmWFRwTl96V1VfN0Frdw?oc=5"
     }
   ],
   "newsTracker": [
@@ -233,7 +233,6 @@
   ],
   "history": {
     "labels": [
-      "Aug 22",
       "Aug 29",
       "Sep 5",
       "Sep 12",
@@ -248,7 +247,8 @@
       "Nov 14",
       "Nov 21",
       "Nov 28",
-      "Dec 5"
+      "Dec 5",
+      "Dec 12"
     ],
     "defcon": [
       1,
