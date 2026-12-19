@@ -1,97 +1,97 @@
 {
   "defconLevel": 1,
   "siLevel": 5,
-  "lastUpdated": "2026-12-13 12:00 UTC",
+  "lastUpdated": "2026-12-20 12:00 UTC",
   "signals": [
     {
       "category": "military",
-      "title": "The United States is considering the possibility of a military invasion of Cuba by the end of the year – media report…",
-      "region": "Global",
-      "severity": "high",
-      "confidence": "Corroborated",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMjAyYkZ6NGdKaDZzZ19zbV9YNU9YdjNOZG13NC1obk9aSmUxTUVxRjc2cmlpZlFKRzlIanJvZ083d01pQmVEQm04SVBLZGVmR0lWdTlnSDRmZ2pJNm9JUmlNWUgweEJIZFFob19VNklXTThkVmxiNHpZV0htdi1IMXhsNlM1Z2ppTFZPaFhFVzJYe…",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMjAyYkZ6NGdKaDZzZ19zbV9YNU9YdjNOZG13NC1obk9aSmUxTUVxRjc2cmlpZlFKRzlIanJvZ083d01pQmVEQm04SVBLZGVmR0lWdTlnSDRmZ2pJNm9JUmlNWUgweEJIZFFob19VNklXTThkVmxiNHpZV0htdi1IMXhsNlM1Z2ppTFZPaFhFVzJYenFORURXVEdJOTJoUndOX2xUbl94Mi1wZlBHaEJsQWd4dDE5MTZBVHNyWDExSjRHWHpfQlA5MDVRdGtDbmoyQXRlMklR0gHUAUFVX3lxTE1tdUpIWHBTSzl3X1hqS2tVTVJ3cFN5QU9MR1ZtVG1PRy1kUlFPRDNQVDhNR1o0RUlraXpXNVdPQTFIVFdnMVJkM0NQZ2RNYjNINGhtaFJOOGxvbU9oekoxekdSMUp6OG9VdzJXVUJfVWc0X0ZlUjNFcW13Sk1tWmNOU2thRlZyczJZcnZjU1pfbktVVjhyNVhEMDgyZGo5WEQzcEthcVhtdlB1Y24ydGZXQ2JWY19jV3VjOEZwVFh1T250bGFYcnN3X0gzYXp0M2dKbWd0?oc=5"
-    },
-    {
-      "category": "military",
-      "title": "Opinion: AR-15s are ideal for mass shootings. The Pentagon knew this decades ago. - The Salt Lake Tribune",
-      "region": "Global",
-      "severity": "high",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlF5eTA2Q0hReVY4dVFDWmZROW9WbG9OVjVxRTEwRTRETjdfTGN3Z2FfTnVna21EZXhqcWpRVzI4ekhTNFFaTFdlY1pQZnpWMzU1NDVVeEdlWGFNZ0ctNmdlT09oNEliWTRjX2lOZE5yS2hDUmN1ZWVKaGpkV3hsZkJEdXY5S2ZXakE?oc=5\" tar…",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlF5eTA2Q0hReVY4dVFDWmZROW9WbG9OVjVxRTEwRTRETjdfTGN3Z2FfTnVna21EZXhqcWpRVzI4ekhTNFFaTFdlY1pQZnpWMzU1NDVVeEdlWGFNZ0ctNmdlT09oNEliWTRjX2lOZE5yS2hDUmN1ZWVKaGpkV3hsZkJEdXY5S2ZXakE?oc=5"
-    },
-    {
-      "category": "military",
-      "title": "San Diego’s defense industry continues to boost local economy, report shows - San Diego Union-Tribune",
+      "title": "Cuba ramps up military defense amid reports of planned US operation - WPLG Local 10",
       "region": "Global",
       "severity": "low",
       "confidence": "Corroborated",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkhsOWxxRzI2dGlYTGtYY2hSUTdMc012RHI2WEN0c1VjcHRiRkNVLUV6eEhkOHo3cWc1VjJQclI5Um1TRzZoWDkwZmJkS0hQWUNQZHJ1Rk1PZk5aa1RIQ0hZTkdxeXJMd2hpNmtjTkR3VDl5UExrNjJBVlZjMktuYkMydWdUeEk4NlJlVDNUV0ZCa…",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkhsOWxxRzI2dGlYTGtYY2hSUTdMc012RHI2WEN0c1VjcHRiRkNVLUV6eEhkOHo3cWc1VjJQclI5Um1TRzZoWDkwZmJkS0hQWUNQZHJ1Rk1PZk5aa1RIQ0hZTkdxeXJMd2hpNmtjTkR3VDl5UExrNjJBVlZjMktuYkMydWdUeEk4NlJlVDNUV0ZCak02Q2VIOEI5Zk1EUTJ2Y2t3a0dtM1I0TERlYmt0d0duQi1NZXRUT3VKZG1VQQ?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWwwaWh6WUc3TFRIdE1kNDJMUlhFZmVQcGJxbW9MTGJiNDRoSHNXQjJtcVFkcjdwcjY3WkRYdEFIN1R5aE9YeU5RZ3lYOHhNcFR3Q0dfTFQta0tQRlJkY0wwSDNWMmZXdkFsZUdrdDEzaWhMZ1FsWVdNWlpYNllJVG56ZG80TkRtS3V2dVZ1dVE3M…",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWwwaWh6WUc3TFRIdE1kNDJMUlhFZmVQcGJxbW9MTGJiNDRoSHNXQjJtcVFkcjdwcjY3WkRYdEFIN1R5aE9YeU5RZ3lYOHhNcFR3Q0dfTFQta0tQRlJkY0wwSDNWMmZXdkFsZUdrdDEzaWhMZ1FsWVdNWlpYNllJVG56ZG80TkRtS3V2dVZ1dVE3M2E0eGJrMndfcDByeEg2ZnFqMklDNDd0NjZ6aG93MDVFVlBUbWc?oc=5"
     },
     {
       "category": "military",
-      "title": "George Answers Your Questions: Poland, Projectiles and Tensions in NATO - Geopolitical Futures",
-      "region": "Europe / NATO",
+      "title": "Trump hints at future for Cuba as military tensions rise, reports of possible US operation emerge - WPLG Local 10",
+      "region": "Global",
+      "severity": "low",
+      "confidence": "Corroborated",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRE5LbHpkN0U3X1JMVWxxVUt3Q3JwbmJEUzhuTEozcUZ3OUF4R3IzSEV5WUZxVVVOQmMxaDJXMUJNaF92MHNvd3VaNXhnZ1ZNeWdrbXF4bmpqWmZEYkpKU1U1cGdjdURGV253OXdjRk80Y2M5Zjl2UjRZal83Y2t6QUp0Q3BnQm5QSVBZTjhZdlJEa…",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRE5LbHpkN0U3X1JMVWxxVUt3Q3JwbmJEUzhuTEozcUZ3OUF4R3IzSEV5WUZxVVVOQmMxaDJXMUJNaF92MHNvd3VaNXhnZ1ZNeWdrbXF4bmpqWmZEYkpKU1U1cGdjdURGV253OXdjRk80Y2M5Zjl2UjRZal83Y2t6QUp0Q3BnQm5QSVBZTjhZdlJEa3ZGcHR3aVExSjVzODFaMkRWSmQxYXlud2RBZGx3bjdtV0s5ajVreTFOYUVQMGFlX3d2TVNnbnZtZHNlWVFuSllZaWNJclQ0T3c?oc=5"
+    },
+    {
+      "category": "si",
+      "title": "AI safety advocate hospitalized after 26-day hunger strike - KTVU",
+      "region": "Global / Frontier Labs",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW9rR21PLWJXUnFwTUFuLS01cUhJVFBYclJMTUlVdGJiUXpPZlRUZ0g4T3ZlbUctZWdsSVQxTTd4Vk1kRGFPXzZyX3RoQ28xNWhZOU82Snpia1NEcUxDM3hwRmVBVEkyWi1fWDg3NHRtVExBdHlNekd4SlVTVDZOVkwzT1g1X0tRei1mRjR5ZF84S…",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW9rR21PLWJXUnFwTUFuLS01cUhJVFBYclJMTUlVdGJiUXpPZlRUZ0g4T3ZlbUctZWdsSVQxTTd4Vk1kRGFPXzZyX3RoQ28xNWhZOU82Snpia1NEcUxDM3hwRmVBVEkyWi1fWDg3NHRtVExBdHlNekd4SlVTVDZOVkwzT1g1X0tRei1mRjR5ZF84SkVGSUwyNjB2NF9KSDRtZV9tMQ?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0VpTFVocVlSSjNiY3gybWNmNnE4d25HckVnR3ktWjF1NVZVMjdXNl9UVDRDX0lkVkpRRktudWJLZEN6Q3lNYnBTQ2wzQ1JTVXJTOXdoamRuYUVaRGZXcGxnNEZsRjJ2LTZSSTdXdmdkX2Y5UVJOV0ZyUjlRSW40RjlBQTREMEp3TEZuTdIBkgFBV…",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0VpTFVocVlSSjNiY3gybWNmNnE4d25HckVnR3ktWjF1NVZVMjdXNl9UVDRDX0lkVkpRRktudWJLZEN6Q3lNYnBTQ2wzQ1JTVXJTOXdoamRuYUVaRGZXcGxnNEZsRjJ2LTZSSTdXdmdkX2Y5UVJOV0ZyUjlRSW40RjlBQTREMEp3TEZuTdIBkgFBVV95cUxPMWczOGNwUnFSbHZIX3c2MFFsTUlocl9YLV9DNW9wckJTdUV0eEFsckdLU3ZCZmk2dlozQS1XbkJBMWVpQ0RyanVrLTcyaEZjbzBNeVM2cXlBMEVia1hQMl96cHFrWkhsUmFHN0dGRWluRkxxRTktS3J3NllwQUFGWmdoWnViN0c2YUl6em9Ja01VUQ?oc=5"
     },
     {
       "category": "military",
-      "title": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders - Herald-Banner",
+      "title": "GM Defense to manufacture parts for Tomahawk missiles - WZZM13.com",
+      "region": "Global",
+      "severity": "high",
+      "confidence": "Single-source",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMW1RQ0VlcDRTQkNIQUliak5Na2VNNzZhWWhUMklnQXNvN0pBeXlXaWRDSGFvMnphVEltWGxIWWtJdGwtOW9mQnJETW8zVHVVMVp6TFVFd1pLSE5tYVcxLTUzTWtmS3BrNExKdnlQV0VEM0N0WU1ITkFDM3JaR2psRS0zUlZycmtIbkdqemQ1UVRLT…",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMW1RQ0VlcDRTQkNIQUliak5Na2VNNzZhWWhUMklnQXNvN0pBeXlXaWRDSGFvMnphVEltWGxIWWtJdGwtOW9mQnJETW8zVHVVMVp6TFVFd1pLSE5tYVcxLTUzTWtmS3BrNExKdnlQV0VEM0N0WU1ITkFDM3JaR2psRS0zUlZycmtIbkdqemQ1UVRLTmxod1dET3hMNXdyRWNQTl9LVWlYZHo1Vi1kaUdSWGJHUkpHMlVzQzlzWU5EenM5dUhnYm95VTFrZnJTRkZ6alR1bVdR?oc=5"
+    },
+    {
+      "category": "military",
+      "title": "TCU leaning on defense, smart shooting as Holy Cross visits - Field Level Media",
+      "region": "Global",
+      "severity": "high",
+      "confidence": "Single-source",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxORDI4a1A3UU9yZFFpcTRxbUZwSWpjSy0yY204NkhuNElzQ3JEa0JNMWREMXNmd1NiVlRfTWNXLVhCeVU0dzd1WDR4dDUtZENNdFRjUml3X2VQbU1sZHdGc2ZSU1N1QVpCNGNRR3E3MUt0UHNvUnZiT1JwV0JBZ1lLT2Ixc2JzV3lvc1AyWFdEUzd2Y…",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORDI4a1A3UU9yZFFpcTRxbUZwSWpjSy0yY204NkhuNElzQ3JEa0JNMWREMXNmd1NiVlRfTWNXLVhCeVU0dzd1WDR4dDUtZENNdFRjUml3X2VQbU1sZHdGc2ZSU1N1QVpCNGNRR3E3MUt0UHNvUnZiT1JwV0JBZ1lLT2Ixc2JzV3lvc1AyWFdEUzd2YWxiT3B3Uw?oc=5"
+    },
+    {
+      "category": "military",
+      "title": "Defense leads to Offense! - NBA.com",
       "region": "Global",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZHNMbjhtZnl1TG1pV3VwTWdkZzNPN0JlOHlEcDdvMEMweFhWenpzMnpEVjI0cXdKb2JiQVl5cWJKb3V1bGwwc0V4Z2JmSi1mSjgwYnVMYVlUUFB5Tk91VUpLUzBoQVluY2VpT25PU204Y1FYMzVnRjY2cllPd2ZCT1poUXBuZzZjYXZrTVo3UVJrY…",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZHNMbjhtZnl1TG1pV3VwTWdkZzNPN0JlOHlEcDdvMEMweFhWenpzMnpEVjI0cXdKb2JiQVl5cWJKb3V1bGwwc0V4Z2JmSi1mSjgwYnVMYVlUUFB5Tk91VUpLUzBoQVluY2VpT25PU204Y1FYMzVnRjY2cllPd2ZCT1poUXBuZzZjYXZrTVo3UVJrYTd1SndwYTczaXZuOXZiNTNQZ2NXNklaTmU1aGY2SWptTzJIZWtBNUFqUkJOd3p4aVRaSmdTMGxJRndQamM1VVgzSFlJbFg4elYtMjBLRlkzWExwRHRKcDJlai1pcGhDdjktWWIxRm1CT04zTEk?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE4tbEZvb0ZhX2F1bWJrRm5KZmJPeVgxZUkyR2RTMDZVYkFGeUlGZWxlUzBQRlF6S21xd1hzRW1aOUhWa045anhrN0swOFN0SW9xVDlYSzJLMmlSMjVpRThsaFlsd0JnYldMeTVueQ?oc=5\" target=\"_blank\">Defense leads to Offense!</a…",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tbEZvb0ZhX2F1bWJrRm5KZmJPeVgxZUkyR2RTMDZVYkFGeUlGZWxlUzBQRlF6S21xd1hzRW1aOUhWa045anhrN0swOFN0SW9xVDlYSzJLMmlSMjVpRThsaFlsd0JnYldMeTVueQ?oc=5"
     },
     {
       "category": "si",
-      "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune",
+      "title": "Second Google engineer resigns over concerns about AI safety - United News of Bangladesh",
+      "region": "Global / Frontier Labs",
+      "severity": "high",
+      "confidence": "Single-source",
+      "time": "1h ago",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlhHS1MzOU94bUhZWGQyTlA5bFlnN01ZdUZpeE9LSUIzN3JtU2hFblVjN1BONFdoZ0FuOGYxWDgzR1NBTnVvbzZUTnQ3N19pc1d4VmdqeldNb01ITzRXYUt2MFJZeEExUU9uZjhuajcyM1g4RWpZUGprTzVRbVExV2tsTGxHa3NtMWhxcGp6WmFsT…",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlhHS1MzOU94bUhZWGQyTlA5bFlnN01ZdUZpeE9LSUIzN3JtU2hFblVjN1BONFdoZ0FuOGYxWDgzR1NBTnVvbzZUTnQ3N19pc1d4VmdqeldNb01ITzRXYUt2MFJZeEExUU9uZjhuajcyM1g4RWpZUGprTzVRbVExV2tsTGxHa3NtMWhxcGp6WmFsT0xxTzhjWVc1Rkx6eHpMWlE?oc=5"
+    },
+    {
+      "category": "si",
+      "title": "Texas Lawmaker Proposes Department of Artificial Intelligence - Hoodline",
       "region": "Global / Frontier Labs",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzd…",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWVpakpZRWl5SEF3NXNBa3VncVNFUWtVNUJUcWpvTDl1M1dsVWR2eEd2ZWJqQ0FHeXhwUjFfUWlaeGpUX2VQSE01TE8tS2hNZUQxakszaC1wY2RiODNjSXd6eng3YjlhVkJLaDJVWFpHSm9kamZjRUVJSjJ2NXFtRGFLLVhvem1BZU9nM0dIcndoS…",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWVpakpZRWl5SEF3NXNBa3VncVNFUWtVNUJUcWpvTDl1M1dsVWR2eEd2ZWJqQ0FHeXhwUjFfUWlaeGpUX2VQSE01TE8tS2hNZUQxakszaC1wY2RiODNjSXd6eng3YjlhVkJLaDJVWFpHSm9kamZjRUVJSjJ2NXFtRGFLLVhvem1BZU9nM0dIcndoSlBFT2NJUTc1dUFkanNiUWZXYzFVQTM?oc=5"
     },
     {
       "category": "si",
-      "title": "OpenAI to finalise investment roadmap for AI, data centres in Telangana - Business Standard",
-      "region": "Global / Frontier Labs",
-      "severity": "moderate",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRhUzR4alRhYUhIdVhtdFVXREt4VVhyaVZ1TUNKSkRmQzF0RXNSOUw4SzdTMV91cmNrM3BzQjJNbkxqQ1FPaDZIN0Fxc1FrTU9oUnFfTGgwTVJwRS1MbDdHWkVyYlMwd3Rpam1KTC1YZGRsdkZJTHBnSW9NMWloZlN3aWVIVWZ1NjZ4UERNZmRKV…",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRhUzR4alRhYUhIdVhtdFVXREt4VVhyaVZ1TUNKSkRmQzF0RXNSOUw4SzdTMV91cmNrM3BzQjJNbkxqQ1FPaDZIN0Fxc1FrTU9oUnFfTGgwTVJwRS1MbDdHWkVyYlMwd3Rpam1KTC1YZGRsdkZJTHBnSW9NMWloZlN3aWVIVWZ1NjZ4UERNZmRKV3ozZFVwcTd2M2pFdlo5YU5ETk5HLVRrRlN3NElVS0JQSEpJbWMtUlFmSG1WWk1KTUNXampoemx4Q1JXNXBfQVBBeGtxOEVWNDRXRV9ya1BxaXlvM3lRZFI2VzhONHPSAfYBQVVfeXFMUDZUQTQ4UlVzZ3Y0aHA5X191OVFSNmM3UDlVbDV1azNsSnIwa25paEVzZk8tZGFwTzRJd0xFUG14LURRRGZUYkdqUzJzcGI0R1AxY1BHQjNmRnl0OVBjWmhjc29SODlhblo0bzhLdmdYSDRNd2tkb0ZlRkpQT0lrcnJNSUR3Qm93b0JycTFxcHFMSGppOU5Mb2F5WjBRRkI5ZjNhM3VyUnRPbjNibm9IMmd0WG1oYmlqVEhHWG1FeUdJZHJBSnZKNk85T0EyLU9tZVlNeVVwMVdQVi1sRm5ZeWVtM2dzdk9mSUFGV1ZBZGhtZVVaQmh3?oc=5"
-    },
-    {
-      "category": "si",
-      "title": "Free AI Image Upscaler RePixel Runs A Powerful 4-Billion-Parameter AI Model On Just 8 GB Of VRAM, No Subscriptions Re…",
+      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job? - India Today",
       "region": "Global / Frontier Labs",
       "severity": "low",
       "confidence": "Single-source",
       "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaVJka2lFQjRITUdrRHBvS0ItNHoyS245M0I1RzBmNHBxYS1HdU12dzA4bG5VZFVSZkRqRWs3d3FLZ2RCbFNfcUJ3OW5hWmY5Rl9ZdXZlN3Fld0FTaDR0bVdGeURnNzR4TFFGUU12VzRWbllMYUNxR2RmRU11TTI4QVA5TF9DVnJiR0lZejczdGNkT…",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaVJka2lFQjRITUdrRHBvS0ItNHoyS245M0I1RzBmNHBxYS1HdU12dzA4bG5VZFVSZkRqRWs3d3FLZ2RCbFNfcUJ3OW5hWmY5Rl9ZdXZlN3Fld0FTaDR0bVdGeURnNzR4TFFGUU12VzRWbllMYUNxR2RmRU11TTI4QVA5TF9DVnJiR0lZejczdGNkTUtvOG1COG5GQURxZC05N0R1VHNTRWN4VHJBajByM0oydU5XMnFmVUNScHRtWHBRUkJFdm05OG9QcUxjWEh2SXZJNlhQeEZoRXAy0gHiAUFVX3lxTFAtRlZzek1oVzFhQnRTX1piLWU1eWV2emh0ZDdVR1c2ZWcxdDFFUXZSdU9zb1lFaVRSdHd2OWJYYmRUUXN3RFJZLUVESlhkeEdvb3ZoQ2hZTFg4LXVPMWJFck0xVlhmWXlxUko1WC11Qll5Z1dfbmo4UTZWWXY3ZE16ZU9qLUlGRkJqOWVkTHZhOHNrd240SjhKZ2xDOEFkVFRrbkkxTy1NYnZjY1NjcEUxcW51dEFPMFpJaWRjRjdKRXJIMlFvczVoOHpOdE1Hc0k1SEtvX2FqZ0pGRlBZOGxLeUE?oc=5"
-    },
-    {
-      "category": "si",
-      "title": "OpenAI updates its flagship AI model: What GPT-6.3 Astra can do - Root-Nation.com",
-      "region": "Global / Frontier Labs",
-      "severity": "low",
-      "confidence": "Single-source",
-      "time": "1h ago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXA5WVpxbzVGU01XU2l4cGRKVnl3c0FrOFE3VWJTb0daeGQtVGxyelVOdE54TEdfSVFnNlo3Vm1YcGNYUF9VdDdvdXpJSktYc3ZQSUpwTzVydjhBOGtBWlplbFBPTHlWdU4tNk5JMkRSYmxwM0p0OU12U2hSOTExTVFyZjRmWFRwTl96V1VfN0Frd…",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXA5WVpxbzVGU01XU2l4cGRKVnl3c0FrOFE3VWJTb0daeGQtVGxyelVOdE54TEdfSVFnNlo3Vm1YcGNYUF9VdDdvdXpJSktYc3ZQSUpwTzVydjhBOGtBWlplbFBPTHlWdU4tNk5JMkRSYmxwM0p0OU12U2hSOTExTVFyZjRmWFRwTl96V1VfN0Frdw?oc=5"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0dSTEhQdzgwYl91c0ZwMmM3Uk1zWVdMTnRJVlVNV0FmbHYtUFVjRWtDZXVVbWpWYkdsdThwdFlMNTNmV2o2YktnR29HLUgwaFRLekQyZmxjajN6OWk0dmFNenI1Y3RuUWdWU084Z2JUb0NMTkFQVDYtcERZMlZHTnJqNTNzUDhUREotYTIxbVZFU…",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0dSTEhQdzgwYl91c0ZwMmM3Uk1zWVdMTnRJVlVNV0FmbHYtUFVjRWtDZXVVbWpWYkdsdThwdFlMNTNmV2o2YktnR29HLUgwaFRLekQyZmxjajN6OWk0dmFNenI1Y3RuUWdWU084Z2JUb0NMTkFQVDYtcERZMlZHTnJqNTNzUDhUREotYTIxbVZFUW5TdDVqd0ZaT3gxUW4yemJ4X1E5T3BjMVpGeGRGTjI2X3gzSFdIdHVlRDR3VmFzdW91dERsbldKQTRsbTVYTEpHTlhMUdIB3AFBVV95cUxPeWhQeHR3cGZTYTRVb2YtSjh3dW95VWc1NzNETDRNWG1HU1FPTW1wdm1qUXVQZzEwWDZGMU5YTlBtR2xzMUlhMmF0Z0NXaGVYR1ZzMmJnZXVIVExSbjluVnVCZ0JRV1NNal9vVjY4MUtFRTVkQm54Ukdwa1I5dVZVa2dfbU55WU11WkZYLVh1bmJJWkNOdU0xQmJVOWlPWjZyZkJjQVlTOVBtUTgwVkdMT2U0eV85YnlHWU1WamZReFFNR05SQUIzN0JqcGtDVGVMd1c3Vy1WX0pnRjRr?oc=5"
     }
   ],
   "newsTracker": [
@@ -233,7 +233,6 @@
   ],
   "history": {
     "labels": [
-      "Aug 29",
       "Sep 5",
       "Sep 12",
       "Sep 19",
@@ -248,7 +247,8 @@
       "Nov 21",
       "Nov 28",
       "Dec 5",
-      "Dec 12"
+      "Dec 12",
+      "Dec 19"
     ],
     "defcon": [
       1,
